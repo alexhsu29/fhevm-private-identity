@@ -145,3 +145,6 @@ npm run preview
 - EIP‑712 需使用者簽名  
 - 完整隱私保護
 
+### 🧾 授權
+MIT License © 2025 alexhsu29  
+Built with using Zama FHEVM + Sepolia Network
