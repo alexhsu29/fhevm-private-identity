@@ -1,5 +1,10 @@
 # 📘 FHEVM Private Identity — Encrypted Age Verification Demo  
 
+> 🇨🇳 中文版本見下方  
+> 🇺🇸 English version first  
+
+---
+
 A privacy‑preserving demo using **Fully Homomorphic Encryption (FHE)** on Ethereum via **Zama FHEVM**.  
 This project encrypts the user's age on the frontend, stores only ciphertext on‑chain, and decrypts results securely on the client side.
 
